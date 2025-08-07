@@ -1,11 +1,8 @@
-import React from "react";
-import nwOne from "../assets/images/nw-1.png";
-import { Link } from "react-router-dom";
-import TwitterIcon from "@mui/icons-material/Twitter";
 import FacebookIcon from "@mui/icons-material/Facebook";
 import InstagramIcon from "@mui/icons-material/Instagram";
-import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import TwitterIcon from "@mui/icons-material/Twitter";
 import { Divider } from "@mui/material";
+import { Link } from "react-router-dom";
 
 import nOne from "../assets/images/n-1.png";
 import v from "../assets/images/v.svg";
